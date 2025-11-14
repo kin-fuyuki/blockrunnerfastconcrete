@@ -1,0 +1,24 @@
+{
+	
+	"values": {
+		"#minecraft:concrete": { "speed": 1.8 },
+		"#minecraft:concrete_powder": { "speed": 1.8 },
+		"#chipped:white_concrete": { "speed": 1.8 },
+		"#chipped:orange_concrete": { "speed": 1.8 },
+		"#chipped:magenta_concrete": { "speed": 1.8 },
+		"#chipped:light_blue_concrete": { "speed": 1.8 },
+		"#chipped:yellow_concrete": { "speed": 1.8 },
+		"#chipped:lime_concrete": { "speed": 1.8 },
+		"#chipped:pink_concrete": { "speed": 1.8 },
+		"#chipped:gray_concrete": { "speed": 1.8 },
+		"#chipped:light_gray_concrete": { "speed": 1.8 },
+		"#chipped:cyan_concrete": { "speed": 1.8 },
+		"#chipped:purple_concrete": { "speed": 1.8 },
+		"#chipped:blue_concrete": { "speed": 1.8 },
+		"#chipped:brown_concrete": { "speed": 1.8 },
+		"#chipped:green_concrete": { "speed": 1.8 },
+		"#chipped:red_concrete": { "speed": 1.8 },
+		"#chipped:black_concrete": { "speed": 1.8 }
+
+	}
+}
